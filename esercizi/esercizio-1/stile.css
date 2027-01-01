@@ -74,4 +74,12 @@ a:hover {color: var(--lapis); }
 @media (max-width: 860px) {
   .scheda { grid-template-columns: 1fr; }
   }
-  
+.pagina {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.versi {
+    white-space: pre-line;
+    line-height: 1.8;
+}

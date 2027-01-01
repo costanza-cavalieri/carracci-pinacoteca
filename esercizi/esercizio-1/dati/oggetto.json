@@ -1,0 +1,19 @@
+{
+  "id": "OGG-0001",
+  "tipo": "oggetto",
+  "titolo": "Madonna Addolorata",
+  "autore": "Autore non indicato",
+  "anno": 1836,
+  "datazione": "1836",
+  "luogo": "Siena, basilica di San Clemente in Santa Maria dei Servi",
+  "tipologia": "Scultura",
+  "materia": "cartapesta",
+  "soggetti": [
+    "Maria Vergine"
+  ],
+  "descrizione": "Statua in cartapesta raffigurante la Madonna Addolorata.",
+  "licenza": "CC BY-SA 4.0",
+  "immagine": "immagini/madonna-addolorata.jpg",
+  "alt": "Statua in cartapesta della Madonna Addolorata",
+  "crediti": "Foto: Sailko, Wikimedia Commons, CC BY-SA 4.0"
+}

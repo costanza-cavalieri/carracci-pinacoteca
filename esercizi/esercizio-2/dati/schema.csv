@@ -6,8 +6,8 @@ titolo,testo,sì,tutti,titolo proprio per i testi; titolo attribuito per gli ogg
 autore,testo,sì,tutti,"Nome Cognome; per gli oggetti anche bottega, officina o manifattura; se non noto, Autore non indicato",dc:creator,oggetti: crm:P108i_was_produced_by > crm:E12_Production > crm:P14_carried_out_by; testi: lrmoo:R17i_was_created_by > lrmoo:F28_Expression_Creation > crm:P14_carried_out_by
 anno,numero,sì,tutti,un solo anno; negativo per le date a.C.; per le date incerte l'anno centrale,dc:date,crm:P4_has_time-span dell'evento di produzione o di creazione
 datazione,testo,no,tutti,"la data come si scrive per le persone: «1819», «metà del XVI secolo»",dc:date,"crm:P4_has_time-span > crm:E52_Time-Span, con la formula come etichetta"
-luogo,testo,no,tutti,luogo di produzione o di composizione,dc:coverage,crm:P7_took_place_at dell'evento di produzione o di creazione
-tipologia,vocabolario,sì,tutti,"oggetti: Scultura; testi: Lauda",dc:type,crm:P2_has_type
+luogo,testo,no,tutti,"per gli oggetti, collocazione originaria; per i testi, luogo di pubblicazione",dc:coverage,crm:P7_took_place_at dell'evento di produzione o di creazione
+tipologia,vocabolario,sì,tutti,"oggetti: Dipinto; testi: Biografia",dc:type,crm:P2_has_type
 materia,testo,no,oggetti,materia e tecnica secondo il vocabolario ICCD,dc:format,crm:P45_consists_of; crm:P32_used_general_technique
 forma,testo,no,testi,"forma metrica: «Ballata», «Sonetto»",,crm:P2_has_type (forma metrica)
 soggetti,lista,no,tutti,"da 2 a 3 termini del Nuovo soggettario (BNCF), scritti come nel thesaurus, separati da punto e virgola",dc:subject,oggetti: crm:P62_depicts; testi: crm:P129_is_about
